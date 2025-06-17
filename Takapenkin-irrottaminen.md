@@ -3,4 +3,6 @@
 - Avaa isofix suojat
 - Nosta penkkiä takareunasta
 
-![DEE998ED-3F3E-430D-B177-B1C77ED4F0A4_1_105_c](https://github.com/user-attachments/assets/83d386ce-afd9-4ab1-b10b-e99b47bc056c)
+Kuvassa on merkitty takareunaa kiinnipitävät kohdat. Muodosta näkee että penkki ikäänkuin nostetaan pois noista kiinnitysraudoista.
+
+![CleanShot 2025-06-17 at 13 39 22](https://github.com/user-attachments/assets/d6a5a0c6-ca12-49c1-9df4-f78f7f6a185b)
