@@ -16,3 +16,5 @@ Esimerkiksi omille HA dashboardeille tälläisen:
 
 Aika paljon:
 
+![CleanShot 2025-06-17 at 13 59 17](https://github.com/user-attachments/assets/28361b20-dbf2-4d66-bf46-90d4875aba08)
+
