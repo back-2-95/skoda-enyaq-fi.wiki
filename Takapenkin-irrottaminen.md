@@ -1,9 +1,10 @@
 ## Takareunan irroitus
 
-- Avaa isofix suojat
-- Nosta penkkiä takareunasta
+Avaa isofix suojat
 
-TODO lisää kuva penkistä alussa.
+![CleanShot 2025-06-17 at 23 24 23](https://github.com/user-attachments/assets/e9c9094d-596b-46ee-89e0-ff3ab202c31b)
+
+- Nosta penkkiä takareunasta
 
 Kuvassa on merkitty takareunaa kiinnipitävät kohdat. Muodosta näkee että penkki ikäänkuin nostetaan pois noista kiinnitysraudoista.
 
