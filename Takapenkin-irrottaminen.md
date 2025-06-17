@@ -4,7 +4,9 @@ Avaa isofix suojat
 
 ![CleanShot 2025-06-17 at 23 24 23](https://github.com/user-attachments/assets/e9c9094d-596b-46ee-89e0-ff3ab202c31b)
 
-- Nosta penkkiä takareunasta
+Vedä penkin yläreunan pehmuste ulos, saat penkin sen jälkeen helposti ylös. Turvavöiden lukot jäävät paikalleen.
+
+![CleanShot 2025-06-17 at 23 24 23](https://github.com/user-attachments/assets/e2fc4445-aff5-4568-b7de-c0d39b2cb45f)
 
 Kuvassa on merkitty takareunaa kiinnipitävät kohdat. Muodosta näkee että penkki ikäänkuin nostetaan pois noista kiinnitysraudoista.
 
