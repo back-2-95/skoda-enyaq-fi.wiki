@@ -11,3 +11,9 @@ Voit lisätä omilla tunnuksillasi (samat kuin sovelluksessa) yhteyden Skodaasi 
 Esimerkiksi omille HA dashboardeille tälläisen:
 
 ![CleanShot 2025-06-17 at 13 56 54](https://github.com/user-attachments/assets/d82f4c67-9cea-486e-bb18-004143d904a9)
+
+## Mitä kaikkea infoa tämän kautta saa?
+
+Aika paljon:
+
+![CleanShot 2025-06-17 at 13 59 17](https://github.com/user-attachments/assets/e357cd5b-85fe-4fb9-9f50-7becee798616)
