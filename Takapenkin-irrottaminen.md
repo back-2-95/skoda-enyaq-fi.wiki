@@ -8,10 +8,7 @@
 
 Toisessa kuvassa esimerkkityökalu, jolla saa tehtyä pienessä tilassa helposti tuon liikkeen ylöspäin
 
-![46D1662F-30A1-416F-8CCB-EF005BC38B92](https://github.com/user-attachments/assets/066dcaf6-7656-404b-a89f-8eaa39608ea6)
-
-
-
+![enyaq-takapenkki-1](https://github.com/user-attachments/assets/d2764ccc-b51d-4f69-ba90-ee160d7ea403)
 
 Vedä penkin yläreunan pehmuste ulos, saat penkin sen jälkeen helposti ylös. Turvavöiden lukot jäävät paikalleen.
 
