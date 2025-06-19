@@ -1,6 +1,8 @@
 ## Takareunan irroitus
 
-1. Irroita etupuolen kiinnikkeet. Toisessa kuvassa esimerkkityökalu, jolla saa tehtyä pienessä tilassa helposti tuon liikkeen ylöspäin
+### Irroita etupuolen kiinnikkeet
+
+Toisessa kuvassa esimerkkityökalu, jolla saa tehtyä pienessä tilassa helposti tuon liikkeen ylöspäin
 
 ![46D1662F-30A1-416F-8CCB-EF005BC38B92](https://github.com/user-attachments/assets/066dcaf6-7656-404b-a89f-8eaa39608ea6)
 
