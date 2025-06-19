@@ -1,5 +1,11 @@
 ## Takareunan irroitus
 
+1. Irroita etupuolen kiinnikkeet. Toisessa kuvassa esimerkkityökalu, jolla saa tehtyä pienessä tilassa helposti tuon liikkeen ylöspäin
+
+![46D1662F-30A1-416F-8CCB-EF005BC38B92](https://github.com/user-attachments/assets/066dcaf6-7656-404b-a89f-8eaa39608ea6)
+
+
+
 Avaa isofix suojat
 
 ![CleanShot 2025-06-17 at 23 24 23](https://github.com/user-attachments/assets/e9c9094d-596b-46ee-89e0-ff3ab202c31b)
