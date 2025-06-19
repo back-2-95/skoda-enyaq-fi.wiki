@@ -17,3 +17,7 @@ Vedä penkin yläreunan pehmuste ulos, saat penkin sen jälkeen helposti ylös. 
 Kuvassa on merkitty takareunaa kiinnipitävät kohdat. Muodosta näkee että penkki ikäänkuin nostetaan pois noista kiinnitysraudoista.
 
 ![CleanShot 2025-06-17 at 13 39 22](https://github.com/user-attachments/assets/d6a5a0c6-ca12-49c1-9df4-f78f7f6a185b)
+
+### Penkki on nyt irti
+
+![62F5DCBE-E383-4E35-B956-9052E3DC5965_1_102_o](https://github.com/user-attachments/assets/0c469448-9500-4d10-bf36-88cdad4a9d7a)
