@@ -1,5 +1,9 @@
 ## Takareunan irroitus
 
+### Avaa isofix suojat
+
+![CleanShot 2025-06-17 at 23 24 23](https://github.com/user-attachments/assets/e9c9094d-596b-46ee-89e0-ff3ab202c31b)
+
 ### Irroita etupuolen kiinnikkeet
 
 Toisessa kuvassa esimerkkityökalu, jolla saa tehtyä pienessä tilassa helposti tuon liikkeen ylöspäin
@@ -8,9 +12,6 @@ Toisessa kuvassa esimerkkityökalu, jolla saa tehtyä pienessä tilassa helposti
 
 
 
-Avaa isofix suojat
-
-![CleanShot 2025-06-17 at 23 24 23](https://github.com/user-attachments/assets/e9c9094d-596b-46ee-89e0-ff3ab202c31b)
 
 Vedä penkin yläreunan pehmuste ulos, saat penkin sen jälkeen helposti ylös. Turvavöiden lukot jäävät paikalleen.
 
