@@ -21,3 +21,9 @@ Kuvassa on merkitty takareunaa kiinnipitävät kohdat. Muodosta näkee että pen
 ### Penkki on nyt irti
 
 ![62F5DCBE-E383-4E35-B956-9052E3DC5965_1_102_o](https://github.com/user-attachments/assets/0c469448-9500-4d10-bf36-88cdad4a9d7a)
+
+Takareunan aukot vasemmalta oikealle
+
+![IMG_5456](https://github.com/user-attachments/assets/df6acaf3-cf0e-4400-8b66-b37962f90fc6)
+![IMG_5457](https://github.com/user-attachments/assets/30698d80-1109-473e-bec1-d9732ace31d3)
+![IMG_5458](https://github.com/user-attachments/assets/06887bc6-fc0f-4228-8999-90ec973fcc09)
